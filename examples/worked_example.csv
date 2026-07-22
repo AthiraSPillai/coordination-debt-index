@@ -1,0 +1,7 @@
+observation_id,stratum,component,indicator,value,stratum_median,stratum_iqr,direction,include,evidence_note
+team-a__workflow-x__2026-w30,workflow-x__medium,V,unplanned_verification_hours,14,10,4,1,1,Illustrative value only
+team-a__workflow-x__2026-w30,workflow-x__medium,R,integration_rework_hours,6,4,4,1,1,Illustrative value only
+team-a__workflow-x__2026-w30,workflow-x__medium,O,handoff_churn_count,1.6,2,2,1,1,Illustrative value only
+team-a__workflow-x__2026-w30,workflow-x__medium,P,rationale_recovery_hours,5.2,2,4,1,1,Illustrative value only
+team-a__workflow-x__2026-w30,workflow-x__medium,D,duplicate_retirement_hours,2.6,1,4,1,1,Illustrative value only
+

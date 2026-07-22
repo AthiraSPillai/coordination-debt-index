@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the Coordination Debt Index or these materials, please cite the paper."
+title: "Coordination Debt Index: Companion Materials"
+type: software
+authors:
+  - family-names: "Pillai"
+    given-names: "Athira S."
+year: 2026
+version: 0.1.0
+repository-code: "https://github.com/AthiraSPillai/coordination-debt-index"
+# Add `doi` and `url` after the SocArXiv preprint is public.
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Pillai"
+      given-names: "Athira S."
+  title: "The Coordination Debt Index: A Measurement Proposal for AI-Assisted Knowledge Work"
+  year: 2026
+  # Add the public SocArXiv URL and DOI after moderation.

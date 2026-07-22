@@ -1,0 +1,7 @@
+observation_id,stratum,component,indicator,value,stratum_median,stratum_iqr,direction,include,evidence_note
+team-workflow-period,workflow-complexity-band,V,indicator_name,,,,1,1,
+team-workflow-period,workflow-complexity-band,R,indicator_name,,,,1,1,
+team-workflow-period,workflow-complexity-band,O,indicator_name,,,,1,1,
+team-workflow-period,workflow-complexity-band,P,indicator_name,,,,1,1,
+team-workflow-period,workflow-complexity-band,D,indicator_name,,,,1,1,
+

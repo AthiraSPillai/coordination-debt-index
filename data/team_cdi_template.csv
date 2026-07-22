@@ -1,0 +1,6 @@
+observation_id,stratum,component,indicator,value,stratum_median,stratum_iqr,direction,include,evidence_note
+team-name__workflow-name__yyyy-ww,workflow-name__complexity-band,V,unplanned_verification_hours,,,,1,1,Hours spent after AI-assisted output to verify correctness/safety/fitness beyond normal review
+team-name__workflow-name__yyyy-ww,workflow-name__complexity-band,R,integration_rework_hours,,,,1,1,Hours spent reconciling incompatible tickets/docs/branches/decisions
+team-name__workflow-name__yyyy-ww,workflow-name__complexity-band,O,ownership_delay_hours,,,,1,1,Delay caused by unclear owner/approver/accountability
+team-name__workflow-name__yyyy-ww,workflow-name__complexity-band,P,rationale_recovery_hours,,,,1,1,Hours spent recovering missing source/version/assumption/rationale
+team-name__workflow-name__yyyy-ww,workflow-name__complexity-band,D,duplicate_retirement_hours,,,,1,1,Hours spent retiring/merging/cleaning duplicate or superseded work
